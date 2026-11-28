@@ -10,7 +10,7 @@ if [[ "${1:-}" == "--quick" ]]; then
   python train_checkpoints.py --task stack_manipulation --controller affine --quick
   python record_checkpoints.py --only quick --levels 100 --max-length 200
   python record_free_running.py --only quick --levels 100
-  python figure_constant_error.py --inputs 20 --samples 200 --out ../results/quick_figures
+  python figure_constant_error.py --out ../results/quick_figures
   echo "Smoke test passed. Outputs in results/; delete them with: rm -rf results"
   exit 0
 fi
